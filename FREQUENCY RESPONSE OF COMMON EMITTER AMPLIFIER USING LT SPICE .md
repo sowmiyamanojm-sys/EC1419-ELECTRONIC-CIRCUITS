@@ -25,13 +25,18 @@
 <img width="520" height="416" alt="image" src="https://github.com/user-attachments/assets/c8e67646-bb9d-4bf3-a4c9-6ba57b0d80f3" />
 
 ## Tabulation
+<img width="948" height="874" alt="image" src="https://github.com/user-attachments/assets/871f7420-8455-4a93-903b-1df05572d824" />
+
+<img width="1166" height="881" alt="image" src="https://github.com/user-attachments/assets/097eba6b-88ee-4189-8181-e1bb953375f4" />
 
 ## Graph
+
+<img width="622" height="906" alt="image" src="https://github.com/user-attachments/assets/440603b3-a377-496c-9c3b-82ed2de09d6c" />
 
 
 ## **Result**
 <img width="787" height="63" alt="image" src="https://github.com/user-attachments/assets/96610a01-3638-4c67-8c6f-b3e6d2b1cc80" />
 
-**VOLTAGE GAIN =**
+**VOLTAGE GAIN = 8.9dB**
 
-**BANDWIDTH =**
+**BANDWIDTH = 100kHz**
